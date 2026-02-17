@@ -1,0 +1,8 @@
+Used AI tools for:
+- Architecture brainstorming for durable execution engine
+- Reviewing concurrency safety patterns
+- Debugging Go module and SQLite setup issues
+- Improving documentation clarity
+- Structuring the onboarding example workflow
+
+All implementation decisions and debugging were performed manually.
